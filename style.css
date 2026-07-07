@@ -1,0 +1,267 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Georgia, serif;
+}
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:65px;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 35px;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+    z-index:100;
+}
+
+.logo{
+    font-size:20px;
+    letter-spacing:5px;
+    color:#111;
+}
+
+nav{
+    display:flex;
+    gap:45px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-size:18px;
+    letter-spacing:3px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#888;
+}
+
+.hero{
+    position:relative;
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.08);
+}
+
+.hero h1{
+    position:absolute;
+    bottom:40px;
+    left:30px;
+    font-size:70px;
+    font-weight:300;
+    color:rgba(70,70,70,.9);
+    letter-spacing:3px;
+}
+
+.hero{
+     background-image: url("https://www.w3schools.com/w3images/hamburger.jpg");
+  height: 100vh;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px 8px;
+}
+
+
+
+body{
+    font-family: Georgia, serif;
+    background:#fff;
+}
+
+.about{
+    width:85%;
+    margin:40px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:60px;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:4px;
+    opacity:.85;
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content h1{
+    text-align:center;
+    font-size:48px;
+    font-weight:300;
+    letter-spacing:5px;
+    margin-bottom:70px;
+}
+
+.about-content h3{
+    text-align:center;
+    font-size:24px;
+    font-weight:300;
+    letter-spacing:4px;
+    margin-bottom:45px;
+}
+
+.about-content p{
+    font-size:21px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.about-content .first{
+    color:#000;
+}
+
+.about-content .second{
+    color:#777;
+}
+
+.about-content span{
+    background:#eee;
+    padding:4px 8px;
+}
+
+.about-image img{
+    width:100%;
+    height:1000px;      /* Adjust height as needed */
+    object-fit:cover;  /* Prevents stretching */
+    border-radius:4px;
+    opacity:0.8;
+}
+
+
+
+body{
+    font-family: Georgia, serif;
+    color:#000;
+}
+
+
+.contact{
+    width:95%;
+    margin:30px auto;
+}
+
+
+.contact h1{
+
+    font-size:50px;
+    font-weight:300;
+    letter-spacing:5px;
+    margin-bottom:70px;
+
+}
+
+
+.contact p{
+
+    font-size:20px;
+    line-height:1.7;
+    margin-bottom:25px;
+
+}
+
+
+.contact h3{
+
+    color:#55788d;
+    font-size:22px;
+    margin:25px 0 30px;
+    font-weight:bold;
+
+}
+
+
+
+form{
+
+    width:85%;
+    margin-top:35px;
+
+}
+
+
+
+input{
+
+    width:100%;
+    height:70px;
+    border:none;
+    border-bottom:1px solid #ccc;
+    padding:0 10px;
+    font-size:18px;
+    font-family:Georgia, serif;
+    outline:none;
+}
+
+
+
+input::placeholder{
+
+    color:#718096;
+    font-size:18px;
+
+}
+
+
+
+input[type="datetime-local"]{
+
+    color:#000;
+
+}
+
+
+
+button{
+
+    margin-top:38px;
+    padding:15px 22px;
+    border:none;
+    background:#eee;
+    font-size:16px;
+    font-family:Georgia, serif;
+    cursor:pointer;
+
+}
+
+
+button:hover{
+
+    background:#ddd;
+
+}
